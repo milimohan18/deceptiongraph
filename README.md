@@ -1,5 +1,7 @@
 # DeceptionGraph
 
+**IP address:** `172.16.29.69`
+
 An adaptive cyber-deception system for enterprise networks.
 
 Static decoys (fake passwords, fake files, fake servers) are placed once and
@@ -31,8 +33,6 @@ pip install -e ".[all]"            # or just ".[dev]" for the core
 dgraph serve                       # web interface at http://127.0.0.1:8000/ui/
 pytest                             # 467 tests, no services, under a minute
 ```
-
-**IP address:** `172.16.29.69`
 
 To open the demo from another computer, start it with
 `dgraph serve --host 0.0.0.0`, find the server's IP address (`hostname -I` on
